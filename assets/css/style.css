@@ -523,3 +523,29 @@ h1, h2, h3 { line-height: 1.25; margin: 0 0 .5em; }
   .lb-prev, .lb-next { top: auto; bottom: 16px; transform: none; }
 }
 .album-nav a:last-child { text-align: right; margin-left: auto; }
+
+/* Blog */
+.blog { max-width: 760px; }
+.album-meta .tag { margin-right: 6px; }
+.post-empty { padding: 28px 0 64px; }
+.post-list { list-style: none; margin: 0; padding: 20px 0 64px; }
+.post-list li { border-bottom: 1px solid var(--border); }
+.post-list a { display: block; padding: 20px 0; color: var(--text); }
+.post-list a:hover { text-decoration: none; }
+.post-list a:hover h2 { color: var(--accent); }
+.post-list time { font-family: var(--mono); font-size: .8rem; color: var(--accent); }
+.post-list h2 { font-size: 1.2rem; margin: 4px 0 6px; transition: color .15s; }
+.post-list p { margin: 0 0 10px; color: var(--muted); font-size: .95rem; }
+.post-body { padding: 24px 0 8px; font-size: 1.02rem; overflow-wrap: break-word; }
+.post-body h2 { font-size: 1.35rem; margin: 2em 0 .6em; }
+.post-body h3 { font-size: 1.1rem; margin: 1.6em 0 .5em; }
+.post-body p, .post-body ul, .post-body ol { margin: 0 0 1.1em; }
+.post-body img { margin: 1.4em auto; border-radius: 8px; border: 1px solid var(--border); }
+.post-body blockquote { margin: 0 0 1.1em; padding: 2px 16px; border-left: 3px solid var(--accent); color: var(--muted); }
+.post-body code { font-family: var(--mono); font-size: .88em; padding: 1px 5px; border-radius: 4px; background: var(--bg-alt); }
+.post-body pre { padding: 14px 16px; border-radius: 8px; background: var(--bg-alt); border: 1px solid var(--border); overflow-x: auto; font-size: .9rem; line-height: 1.5; }
+.post-body pre code { padding: 0; background: none; }
+.post-body hr { border: 0; border-top: 1px solid var(--border); margin: 2em 0; }
+.post-body table { border-collapse: collapse; margin: 0 0 1.1em; display: block; overflow-x: auto; }
+.post-body th, .post-body td { border: 1px solid var(--border); padding: 6px 12px; }
+.post-body > :first-child { margin-top: 0; }
