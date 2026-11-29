@@ -30,7 +30,7 @@ assets/video/         # album videos (H.264 MP4, keep each well under 100 MB)
 - **Placeholders:** anything in `[square brackets]` is meant to be replaced.
 - **Publications:** copy a `<li class="pub">` block; set `data-type` to `journal`, `conference`, or `preprint` so the filter buttons work.
 - **Photo albums:** put images in `assets/img/events/<id>/` (and smaller copies in `thumb/`), add an entry to `assets/js/events.js`, then add `<a class="pic-link" href="photos.html?e=<id>">Photos</a>` to the news item. `photos.html` with no `?e=` lists every album.
-- **Blog posts:** write `posts/<id>.md` in Markdown, then add `{id, date, title, summary, tags}` to the top of `assets/js/posts.js`. Put images in `assets/img/blog/<id>/` and reference them as `![caption](assets/img/blog/<id>/photo.jpg)`. Posts load via `fetch`, so preview with the local server below (opening the file directly won't work).
+- **Blog posts:** write `posts/blog-<n>.md` in Markdown (next number up), then add `{id: "blog-<n>", date, title}` to the top of `assets/js/posts.js` (`summary` and `tags` are optional). Put images in `assets/img/blog/<id>/` and reference them as `![caption](assets/img/blog/<id>/photo.jpg)`. Posts load via `fetch`, so preview with the local server below (opening the file directly won't work).
 - **Shrinking a video:** `ffmpeg -i in.MOV -vf "setpts=0.5*PTS,scale=960:-2" -c:v libx264 -crf 30 -an -movflags +faststart out.mp4` (2x speed, no audio).
 - **Remove a section:** delete its `<section>` and the matching link in `<nav>`.
 
