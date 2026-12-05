@@ -374,7 +374,7 @@ def page(*, prefix, title, description, url, og_type, body, extra_head=""):
         <a href="{p}index.html#education">Education</a>
         <a href="{p}index.html#experience">Experience</a>
         <a href="{p}index.html#awards">Awards</a>
-        <a href="{p}blog.html" class="active">Blog</a>
+        <a href="{p}blog.html" class="active">Blog (JP)</a>
         <a href="{p}index.html#contact">Contact</a>
         <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
           <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
@@ -489,12 +489,12 @@ def build_list(posts):
     )
     body = f"""      <header class="album-head">
         <a class="back-link" href="index.html">← Home</a>
-        <h1>Blog</h1>
+        <h1>Blog (JP)</h1>
       </header>
 {listing}"""
     return page(
         prefix="",
-        title=f"Blog | {AUTHOR}",
+        title=f"Blog (JP) | {AUTHOR}",
         description=BLOG_DESCRIPTION,
         url=f"{SITE}/blog.html",
         og_type="website",
